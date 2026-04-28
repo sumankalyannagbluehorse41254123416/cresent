@@ -25,12 +25,12 @@ export default async function page() {
       {/* Content */}
       <div className="container mx-auto sm:px-4 py-8">
         <div className="w-full text-left">
-          <h1 className="text-center text-[48px] font-[300] mb-6">
+          <h1 className="mb-6 text-2xl sm:text-4xl font-semibold text-gray-800">
             {profileData.title || 'Profile'}
           </h1>
           {profileData.description ? (
             <div
-              className="mx-auto max-w-4xl text-justify text-[17px] leading-6 sm:leading-relaxed text-gray-700"
+              className="mx-auto max-w-5xl text-justify text-[17px] leading-6 sm:leading-relaxed text-gray-700"
               dangerouslySetInnerHTML={{ __html: profileData.description }}
             />
           ) : (

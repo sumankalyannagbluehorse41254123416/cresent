@@ -91,7 +91,7 @@ export default async function Page() {
                 backgroundPosition: "left bottom",
               }}
             >
-              Crescent Group of Industries
+              Crescent
             </h3>
           </div>
         </div>
