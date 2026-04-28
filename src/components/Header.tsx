@@ -25,7 +25,7 @@ export default function Header() {
       },
     },
     {
-      label: "CRESCENT GROUP",
+      label: "CRESCENT",
       hoverPanel: {
         title: "CRESCENT GROUP",
         points: [
